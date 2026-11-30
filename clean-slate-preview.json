@@ -1,0 +1,11 @@
+{
+  "version": "0.5.0",
+  "notes": "The app is called Clean Slate now. If you had it under its old name, install this one by hand once: your things, saved passwords and notes' links come across by themselves on the first launch, and your Mac asks again for Full Disk Access, notifications and each saved password. Settings is one screen in sections, everyday choices first and the rest folded under *More*, with *Sources* and *Your algorithm* among them. Every setting, section, panel and kept thing has its own place the app can take you to, and a note can link to one. And the search box finds the app itself: type the name of a setting or a screen, one of its choices or another word for it, and one press goes there.",
+  "pub_date": "2026-11-30T21:55:58Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZHIwREVOalBuUVFESzh1UlhqbkUrMHFsejhvR2piRUUrWkd3ZGpKMVVMMHluYXVXcjNpTmZwaEEvaUtlSkZ1ZXRlN3lwUEplSkpYbWFJZzYxQWNDRHU3Y2gra3gzNVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc1NjA4CWZpbGU6Q2xlYW4gU2xhdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCmFtRkd0M3FXRUYzSVcvWjFJSzQ3S0pyckU0YWtiWkxuUUNZaXg1WlFFUitVb3M4TGthN2dXTzBtSnBrQU5hV1lLZFhLUDNoRllyUWZTZUxlblFzV0R3PT0K",
+      "url": "https://github.com/filter-everything/releases/releases/download/v0.5.0/Clean-Slate_0.5.0_aarch64.app.tar.gz"
+    }
+  }
+}

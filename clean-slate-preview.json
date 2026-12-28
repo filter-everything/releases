@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
-  "notes": "The whole app is calmer. Every screen is built the same way now, fits the room it has, and says one short line where a label is not enough. Nothing covers your page any more: what a press opens appears in place, under what it is about, and instead of *Are you sure?* the app does it at once and offers *Undo*, which \u2318Z presses. There are five ready-made looks, each in light and dark, and *Calm* is the starting one; *Light or dark* is each mode's own. Settings is in short rows, with Appearance in five parts. Sources has one box that finds sites, shows and accounts, and a source says something only when it needs you. A card says where it is from and when once, keeps at most five presses with the rest behind its \u22ef, and cards in a row end together. Every panel folds from the arrow by its name, and you arrange your page with *Up*, *Down*, *Wider*, *Narrower* and *Take off*, without dragging. The reader has one bar, search shows what it found in four groups, and the player's bar is lean with the rest in *More for this episode*, a sleep timer among it. What a filter held back has left your page for a list in Settings. Connections now stay private against the computers of the future too.",
-  "pub_date": "2026-12-20T20:22:02Z",
+  "version": "0.9.0",
+  "notes": "Clean Slate now takes a link from other apps on a Mac: in Safari or Podcasts, press Share, then *Clean Slate*, and keep it or bookmark it in the mode you choose. The Mac ships this switched off, and the app tells you once where to switch it on. Home has *Check for new stories*. A story a filter held back can turn that filter off, with *Undo*, and the filter list says *Turn off* and *Turn on*. Searching from Home for a setting takes you to that setting, *Next* is back under the headline, and lines and edges are easier to see in the dark. Removing a source or a whole site now asks first. Outlook and Hotmail are off the list of mail accounts for now, because they need Microsoft's own sign-in page, which the app does not have yet.",
+  "pub_date": "2026-12-28T12:20:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZHIwREVOalBuUWUxeFE4UCtjRVFXL016Q0lVOGFjTFFQc0ZvL3RZdnAxVHl3Nkpkek54TUN0RHFlK2xWdXBDYmZyUEM1aVNKY2pvbGZOcnl2RDIzRzNKNHpJVlFGZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk3ODI0CWZpbGU6Q2xlYW4gU2xhdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuOC4wClVqQVEzL1BQVXZJQ3lrSmFSYVJjZUUxdXhRcjg2NTJwaU01dGhqUDNRQjA3MUZ0N3dKOUg5WmFsUFZkZG5oMkVKNFlVamozOFhTeWlnOVl4QjNDcENnPT0K",
-      "url": "https://github.com/filter-everything/releases/releases/download/v0.8.0/Clean-Slate_0.8.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZHIwREVOalBuUVQ5YnB0ZXViZm8vOWVXRk1zN1BoZXhMUXRmbjhCcGd6Tjkwa1lIREpNWGhERi9aRG96Yk9TUG9rM1VUTWJ1QnZsWjJGcGYwQkdDNStzMEZlb0pWSXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwMTUxCWZpbGU6Q2xlYW4gU2xhdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuOS4wClBHcnFmdEw3TFB1LzM0L283bmdkNEVDR2doaWdBcFArMEVJWThDaHMwdUlBWHNZU3lBd1ZBWDB3S09mUkhtOCtQemw2ZXNnQzhiV2FRZWpyUmYzNUJ3PT0K",
+      "url": "https://github.com/filter-everything/releases/releases/download/v0.9.0/Clean-Slate_0.9.0_aarch64.app.tar.gz"
     }
   }
 }
